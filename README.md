@@ -1,1 +1,1 @@
-# DeutschMate
+# Deutsch Mate - Learn German
