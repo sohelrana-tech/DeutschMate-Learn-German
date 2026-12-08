@@ -1,10 +1,16 @@
 # Deutsch Mate - Learn German
 
-**DeutschMate** is a complete German course for beginners (A1) in a single Android app — fully offline, no account, no ads. Everything runs on your phone: lessons, words, sounds and your progress never leave the device.
+**DeutschMate** is a German course in a single Android app, built level by level — from A1 up to B2. The complete A1 level is in the app today, and each new level will be added to this same app as an update, with your progress carried over. Fully offline, no account, no ads: lessons, words, sounds and your progress never leave your phone.
 
 Learn • Practice • Speak • Master
 
-## What is inside
+## Levels
+
+- **A1 — complete** ✅
+- **A2 — in preparation**
+- **B1, B2 — planned**
+
+## What is inside (A1)
 
 - **23 lessons** that follow the A1 course step by step
 - **1,061 words** in 34 sections — every word with its article, plural, an example sentence with English translation, and a speaker button for pronunciation
@@ -26,4 +32,4 @@ The app checks this repo for new versions: in the app, open **Settings → About
 
 ## About the course
 
-The vocabulary follows the Goethe A1 word list (plus useful everyday words), and the grammar follows the A1 course structure — rewritten for phone study with patterns, tricks and speakable tables.
+Each level follows its official word list and course grammar structure — for A1, the vocabulary follows the Goethe A1 list (plus useful everyday words) — rewritten for phone study with patterns, tricks and speakable tables.
